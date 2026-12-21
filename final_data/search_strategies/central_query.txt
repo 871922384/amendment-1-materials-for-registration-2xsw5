@@ -1,0 +1,13 @@
+#1 MeSH descriptor: [Urinary Retention] explode all trees
+#2 ("urinary retention" OR "postoperative urinary retention" OR "post-operative urinary retention" OR "postoperative retention" OR POUR OR "voiding dysfunction" OR "urine retention" OR "retention of urine" OR "bladder retention"):ti,ab
+#3 MeSH descriptor: [Postoperative Complications] explode all trees
+#4 MeSH descriptor: [General Surgery] explode all trees
+#5 MeSH descriptor: [Hernia, Inguinal] explode all trees
+#6 MeSH descriptor: [Cholecystectomy] explode all trees
+#7 MeSH descriptor: [Colorectal Surgery] explode all trees
+#8 MeSH descriptor: [Hemorrhoidectomy] explode all trees
+#9 MeSH descriptor: [Appendectomy] explode all trees
+#10 MeSH descriptor: [Bariatric Surgery] explode all trees
+#11 ("general surgery" OR "general surgical" OR "abdominal surgery" OR "abdominal operation" OR hernia OR herniorrhaphy OR "hernia repair" OR cholecystectomy OR cholecystectomies OR colectomy OR proctectomy OR "rectal resection" OR "anterior resection" OR "low anterior resection" OR abdominoperineal OR "rectal cancer" OR "transanal endoscopic microsurgery" OR colorectal OR anorectal OR hemorrhoidectomy OR haemorrhoidectomy OR appendectomy OR appendicectomy OR bariatric OR gastrectomy OR "gastric surgery" OR "liver resection" OR hepatectomy OR pancreatectomy OR "pancreatic surgery" OR "biliary surgery" OR thyroidectomy OR "thyroid surgery" OR mastectomy OR "breast surgery"):ti,ab
+#12 (#1 OR #2) AND (#3 OR #4 OR #5 OR #6 OR #7 OR #8 OR #9 OR #10 OR #11)
+#13 #12 with Publication Year from 2000 to 2026, in Trials

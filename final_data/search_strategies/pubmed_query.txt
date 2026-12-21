@@ -1,0 +1,38 @@
+(
+  "Urinary Retention"[MeSH] OR "urinary retention"[tiab] OR
+  "urine retention"[tiab] OR "retention of urine"[tiab] OR
+  "bladder retention"[tiab] OR POUR[tiab]
+  OR "postoperative urinary retention"[tiab] OR
+  "post-operative urinary retention"[tiab]
+  OR "postoperative retention"[tiab] OR "voiding dysfunction"[tiab] OR
+  "urinary retention"[ot]
+)
+AND
+(
+  "general surgery"[tiab] OR "general surgical"[tiab] OR
+  "abdominal surgery"[tiab]
+  OR "abdominal operation"[tiab] OR hernia[tiab] OR herniorrhaphy[tiab] OR
+  "hernia repair"[tiab]
+  OR cholecystectomy[tiab] OR cholecystectomies[tiab] OR
+  colectomy[tiab] OR proctectomy[tiab]
+  OR "rectal resection"[tiab] OR "anterior resection"[tiab] OR
+  "low anterior resection"[tiab]
+  OR abdominoperineal[tiab] OR "rectal cancer"[tiab] OR
+  "transanal endoscopic microsurgery"[tiab]
+  OR colorectal[tiab] OR anorectal[tiab]
+  OR hemorrhoidectomy[tiab] OR haemorrhoidectomy[tiab] OR appendectomy[tiab]
+  OR appendicectomy[tiab] OR bariatric[tiab] OR gastrectomy[tiab] OR
+  "gastric surgery"[tiab]
+  OR "liver resection"[tiab] OR hepatectomy[tiab] OR pancreatectomy[tiab]
+  OR "pancreatic surgery"[tiab] OR "biliary surgery"[tiab] OR
+  thyroidectomy[tiab]
+  OR "thyroid surgery"[tiab] OR mastectomy[tiab] OR "breast surgery"[tiab]
+  OR "General Surgery"[MeSH] OR "Hernia, Inguinal"[MeSH] OR
+  "Cholecystectomy"[MeSH]
+  OR "Colorectal Surgery"[MeSH] OR "Hemorrhoidectomy"[MeSH] OR
+  "Appendectomy"[MeSH]
+  OR "Bariatric Surgery"[MeSH] OR "Abdomen/surgery"[MeSH]
+  OR "Digestive System Surgical Procedures"[MeSH] OR
+  "Postoperative Complications"[MeSH]
+)
+AND ("2000/01/01"[Date - Publication] : "3000/12/31"[Date - Publication])

@@ -1,0 +1,35 @@
+('urinary retention'/exp
+ OR 'postoperative urinary retention':ti,ab OR
+ 'post-operative urinary retention':ti,ab
+ OR 'postoperative retention':ti,ab OR 'pour':ti,ab OR
+ 'voiding dysfunction':ti,ab
+ OR 'urine retention':ti,ab OR 'retention of urine':ti,ab OR
+ 'bladder retention':ti,ab
+ OR 'urinary retention':ti,ab)
+AND
+('general surgery'/exp OR 'abdominal surgery'/exp OR 'hernia'/exp OR
+'inguinal hernia'/exp
+ OR 'cholecystectomy'/exp OR 'colorectal surgery'/exp OR
+ 'anorectal surgery'/exp
+ OR 'hemorrhoidectomy'/exp OR 'appendectomy'/exp OR 'bariatric surgery'/exp
+ OR 'gastrectomy'/exp OR 'liver resection'/exp OR 'pancreatectomy'/exp
+ OR 'thyroidectomy'/exp OR 'mastectomy'/exp OR 'postoperative complication'/exp
+ OR 'general surgery':ti,ab OR 'general surgical':ti,ab OR
+ 'abdominal surgery':ti,ab
+ OR 'abdominal operation':ti,ab OR hernia*:ti,ab OR herniorrhaphy:ti,ab OR
+ 'hernia repair':ti,ab
+ OR cholecystectomy:ti,ab OR cholecystectomies:ti,ab OR
+ colectomy:ti,ab OR proctectomy:ti,ab
+ OR 'rectal resection':ti,ab OR 'anterior resection':ti,ab OR
+ 'low anterior resection':ti,ab
+ OR abdominoperineal:ti,ab OR 'rectal cancer':ti,ab OR
+ 'transanal endoscopic microsurgery':ti,ab
+ OR colorectal:ti,ab OR anorectal:ti,ab
+ OR hemorrhoidectomy:ti,ab OR haemorrhoidectomy:ti,ab OR appendectomy:ti,ab
+ OR appendicectomy:ti,ab OR bariatric:ti,ab OR gastrectomy:ti,ab OR
+ 'gastric surgery':ti,ab
+ OR 'liver resection':ti,ab OR hepatectomy:ti,ab OR pancreatectomy:ti,ab
+ OR 'pancreatic surgery':ti,ab OR 'biliary surgery':ti,ab OR
+ thyroidectomy:ti,ab
+ OR 'thyroid surgery':ti,ab OR mastectomy:ti,ab OR 'breast surgery':ti,ab)
+AND [2000-2026]/py
