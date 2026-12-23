@@ -28,12 +28,13 @@ Because OSF registration storage nodes are immutable after registration and new 
 
 ### Final public data package (`final_data/`)
 
-- `final_data/Supplementary_Data.xlsx`: Five-sheet audit workbook:
+- `final_data/Supplementary_Data.xlsx`: Six-sheet audit workbook:
   - `S3 Sampling Strata 30` (30 sampling strata, base design weights, and Kalton/Lohr retrieval-nonresponse-adjusted weights)
   - `S4 Reporting Quality` (6 reporting quality domains)
   - `S5 Definition Families` (7 definition families with base-weight sensitivity estimates)
-  - `S6 Included Studies Audit` (all 2,181 unique included reports, 49 study-level columns)
-  - `S7 Volume Threshold Audit` (484 construct-specific threshold rows across 350 numeric-threshold reports, 11 columns)
+  - `S6 Included Studies Audit` (all 2,191 unique included reports: 1,723 POUR-focused, 461 sampled incidental, and 7 unweighted verification-supplement reports; 49 study-level columns)
+  - `S7 Volume Threshold Audit` (483 construct-specific threshold rows across 348 numeric-threshold reports, 11 columns)
+  - `S8 Verification Supplement` (7 included incidental reports outside the original 30-stratum sampling frame, unweighted)
 - `final_data/kalton_lohr_estimator.py`: Standalone Python 3.12 (NumPy) implementation of `kalton_lohr_ratio_ci` for Kalton/Lohr weighted ratio estimation with Taylor-linearized finite-population-corrected 95% confidence intervals.
 - `final_data/search_strategies/`: Verbatim executed search strategies (executed 16 December 2026) for all 9 databases:
   - `pubmed_query.txt` (PubMed/MEDLINE)
